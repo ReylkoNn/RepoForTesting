@@ -17,7 +17,8 @@ RepoForTesting/
 ├── workflows/
 ├── check_pr3_data.py
 ├── make_aml_sample.py
-└── create_aml_sample.bat
+├── create_aml_sample.bat
+└── ORANGE_BEGINNER_RU.md
 ```
 
 Я перенёс имеющиеся таблицы в `data`, извлёк `loan_approval_dataset.csv` из архива и создал папки для отчёта и Orange-workflow. В `report`, `workflows` и `data/aml` положены Git-маркеры, чтобы пустые папки сохранились в репозитории. Большой AML CSV и созданные из него выборки исключены из Git через `.gitignore`.
@@ -65,7 +66,7 @@ B:\Практика3\data\aml\HI-Small_Trans_sample_5pct.csv
 
 ## Шаг 3. Собрать workflow в Orange
 
-Установите/запустите Orange Data Mining 3.36 или новее. Для каждой части удобнее сохранить отдельный workflow в `B:\Практика3\workflows\`. Сохраняйте результаты и скриншоты в `B:\Практика3\report\`.
+Подробная инструкция по интерфейсу и подключению виджетов находится в отдельном файле [ORANGE_BEGINNER_RU.md](ORANGE_BEGINNER_RU.md). Ниже — краткий план. Установите/запустите Orange Data Mining 3.36 или новее. Для каждой части удобнее сохранить отдельный workflow в `B:\Практика3\workflows\`. Сохраняйте результаты и скриншоты в `B:\Практика3\report\`.
 
 ### Задание 1 — кредитный скоринг
 
