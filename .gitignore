@@ -1,0 +1,3 @@
+# Keep the large AML source data and generated samples out of Git.
+/data/aml/HI-Small_Trans.csv
+/data/aml/HI-Small_Trans_sample_*.csv
